@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Urban Threads | Shop</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div id="navbar"></div>
+
+  <!-- Shop Section -->
+  <section class="shop-section">
+    <h1 class="shop-title">All Products</h1>
+
+    <!-- Search -->
+    <div class="search-bar-wrap">
+      <label for="product-search" class="sr-only">Search products</label>
+      <input
+        type="search"
+        id="product-search"
+        class="product-search-input"
+        placeholder="Search products by name or category..."
+        autocomplete="off"
+      />
+    </div>
+
+    <!-- Category Filter -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-category="All">All</button>
+      <button class="filter-btn" data-category="Hoodies">Hoodies</button>
+      <button class="filter-btn" data-category="T-Shirts">T-Shirts</button>
+      <button class="filter-btn" data-category="Sneakers">Sneakers</button>
+      <button class="filter-btn" data-category="Accessories">Accessories</button>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="products-grid" id="products-grid">
+      <p class="loading-text">Loading products...</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Urban Threads. All rights reserved.</p>
+  </footer>
+
+  <script src="./js/firebase-env.js"></script>
+  <script type="module" src="./js/navbar.js"></script>
+  <script type="module" src="./js/product.js"></script>
+
+</body>
+</html>

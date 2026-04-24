@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Urban Threads | Login</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div id="navbar"></div>
+
+  <!-- Auth Section -->
+  <section class="auth-section">
+    <div class="auth-box">
+
+      <h2 id="auth-title">Login</h2>
+
+      <label for="email" class="sr-only">Email address</label>
+      <input type="email" id="email" placeholder="Email" autocomplete="email" />
+      <label for="password" class="sr-only">Password</label>
+      <input type="password" id="password" placeholder="Password" autocomplete="current-password" />
+
+      <button class="btn" id="login-submit">Login</button>
+      <button class="btn btn-outline" id="google-signin">Sign in with Google</button>
+
+      <p id="auth-error" class="auth-error" role="alert" aria-live="polite"></p>
+
+      <p class="auth-switch">
+        Don't have an account? 
+        <span id="switch-auth">Sign Up</span>
+      </p>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Urban Threads. All rights reserved.</p>
+  </footer>
+
+  <script src="./js/firebase-env.js"></script>
+  <script type="module" src="./js/navbar.js"></script>
+  <script type="module" src="./js/auth.js"></script>
+
+</body>
+</html>
